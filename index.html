@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SummerCraft - Твой идеальный сервер</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Иконки FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <header>
+        <div class="logo">SUMMERCRAFT</div>
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#features">Возможности</a>
+            <a href="#rules">Правила</a>
+            <a href="#players">Игроки</a> <!-- Новая ссылка -->
+            <a href="#vote">Голосование</a>
+        </nav>
+        <div class="header-ip" onclick="copyIP('SummerCraft-jRor.aternos.me:64182')">
+            <i class="fa-solid fa-copy"></i> Копировать IP
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section id="home" class="hero">
+        <h1>Добро пожаловать в SummerCraft</h1>
+        <p>Уникальный мир с приватами, экономикой, кастомными зачарованиями и дружным сообществом. Заходи и строй свою историю!</p>
+        
+        <div class="ip-container">
+            <div class="ip-text" id="ip">SummerCraft-jRor.aternos.me:64182</div>
+            <button class="ip-btn" onclick="copyIP('SummerCraft-jRor.aternos.me:64182')"><i class="fa-solid fa-copy"></i> Скопировать IP</button>
+        </div>
+
+        <!-- Интерактивные вкладки (Режимы) -->
+        <div class="tabs-section">
+            <div class="tab-buttons">
+                <button class="tab-btn active" onclick="openTab('tab1')">🌍 Мир и Выживание</button>
+                <button class="tab-btn" onclick="openTab('tab2')">💰 Экономика</button>
+                <button class="tab-btn" onclick="openTab('tab3')">⚔️ Кланы и RPG</button>
+            </div>
+            
+            <div class="tab-content active" id="tab1">
+                <h3>Классическое выживание с защитой</h3>
+                <p>Исследуй бескрайние просторы, строй базы и защищай их с помощью наших продвинутых приват-блоков (алмазный и изумрудный). Мы используем CoreProtect, поэтому любые разрушения легко откатить.</p>
+            </div>
+            <div class="tab-content" id="tab2">
+                <h3>Зарабатывай и торгуй</h3>
+                <p>У нас работает аукцион (/ah), где каждый может выставить свои ресурсы. Продавай вещи с помощью /seller, зарабатывай деньги и покупай привилегии или другие ресурсы у других игроков.</p>
+            </div>
+            <div class="tab-content" id="tab3">
+                <h3>Сражайся и прокачивайся</h3>
+                <p>Более 80 кастомных зачарований на оружие и броню. Создай свой клан, объявляй войны, захватывай территории и сражайся с боссами, которых мы добавили в игру!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция возможностей -->
+    <section id="features" class="features">
+        <h2>Почему стоит играть у нас?</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fa-solid fa-shield-halved icon"></i>
+                <h3>Честная игра</h3>
+                <p>Никакого читерства (NoCheatPlus) и гриферства. Мы следим за порядком 24/7.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-gem icon"></i>
+                <h3>Приваты</h3>
+                <p>Поставь алмазный блок и забудь о ворах. Твоя территория под надежной защитой.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-users icon"></i>
+                <h3>Дружное комьюнити</h3>
+                <p>У нас играют адекватные люди, всегда помогут новичкам и составят компанию в ивентах.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Правил -->
+    <section id="rules" class="rules">
+        <h2>📜 Правила сервера</h2>
+        <div class="rule-list">
+            <div class="rule-item">
+                <h4>1. Запрещено читерство</h4>
+                <p>Любые моды на полет, киллауру, X-Ray или автокликеры приведут к блокировке аккаунта.</p>
+            </div>
+            <div class="rule-item">
+                <h4>2. Уважайте друг друга</h4>
+                <p>Оскорбления, токсичность и спам в чате строго запрещены.</p>
+            </div>
+            <div class="rule-item">
+                <h4>3. Не вредите серверу</h4>
+                <p>Дюпы (баги), лаг-машины и краш-эксплойты запрещены. Если нашли баг — сообщите админам.</p>
+            </div>
+            <div class="rule-item">
+                <h4>4. Приваты и территории</h4>
+                <p>Нельзя ставить приватные блоки вплотную к чужой территории без согласия хозяина.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- НОВАЯ СЕКЦИЯ: СПИСОК ИГРОКОВ -->
+    <section id="players" class="players-section">
+        <h2>👥 Наши игроки</h2>
+        <p>Список активных участников и администрации сервера</p>
+        
+                <div class="players-grid">
+            <!-- Админ -->
+            <div class="player-card admin">
+                <img src="https://crafatar.com/avatars/JDH938049?size=100&overlay" alt="JDH938049">
+                <div class="player-info">
+                    <span class="player-name">JDH938049</span>
+                    <span class="player-role">Администратор</span>
+                </div>
+            </div>
+            
+            <!-- Игрок 1 -->
+            <div class="player-card player">
+                <img src="https://crafatar.com/avatars/Unise85?size=100&overlay" alt="Unise85">
+                <div class="player-info">
+                    <span class="player-name">Unise85</span>
+                    <span class="player-role">Игрок</span>
+                </div>
+            </div>
+
+            <!-- Игрок 2 -->
+            <div class="player-card player">
+                <img src="https://crafatar.com/avatars/STEPAVERESOV?size=100&overlay" alt="STEPAVERESOV">
+                <div class="player-info">
+                    <span class="player-name">STEPAVERESOV</span>
+                    <span class="player-role">Игрок</span>
+                </div>
+            </div>
+
+            <!-- Игрок 3 -->
+            <div class="player-card player">
+                <img src="https://crafatar.com/avatars/q251015q?size=100&overlay" alt="q251015q">
+                <div class="player-info">
+                    <span class="player-name">q251015q</span>
+                    <span class="player-role">Игрок</span>
+                </div>
+            </div>
+
+            <!-- Игрок 4 -->
+            <div class="player-card player">
+                <img src="https://crafatar.com/avatars/Joper84594?size=100&overlay" alt="Joper84594">
+                <div class="player-info">
+                    <span class="player-name">Joper84594</span>
+                    <span class="player-role">Игрок</span>
+                </div>
+            </div>
+        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Голосования -->
+    <section id="vote" class="vote">
+        <h2>🗳️ Поддержи сервер!</h2>
+        <p>Проголосуй за наш сервер на мониторингах и получи бесплатные награды в игре!</p>
+        <div class="vote-buttons">
+            <button onclick="showReward('monitoring1')">Мониторинг #1</button>
+            <button onclick="showReward('monitoring2')">Мониторинг #2</button>
+            <button onclick="showReward('monitoring3')">Мониторинг #3</button>
+        </div>
+        <div id="reward-message" class="reward-message"></div>
+    </section>
+
+    <footer>
+        &copy; 2026 SummerCraft. Все права защищены.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
